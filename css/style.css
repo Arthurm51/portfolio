@@ -220,6 +220,15 @@ button {
   content: "○";
 }
 
+.badge--running {
+  color: var(--pending);
+  background: var(--pending-bg);
+}
+
+.badge--running::before {
+  content: "◐";
+}
+
 /* =========================================================
    Header / Nav
    ========================================================= */

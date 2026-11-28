@@ -1,6 +1,6 @@
 // Data for the "Projects" section (English version).
 // Edit this array to add your personal/open source projects.
-// status: "pass" (published project) | "pending" (placeholder, not filled in yet)
+// status: "pass" (published project) | "running" (in progress, no link) | "pending" (placeholder, not filled in yet)
 // link: when set, the whole card becomes a single link to that URL.
 
 const PROJECTS = [
@@ -8,23 +8,16 @@ const PROJECTS = [
     status: "pass",
     name: "CTFL Foundation Level Study Notes",
     description:
-      "Study guide for the ISTQB CTFL 4.0 certification: annotated syllabus, flashcards, study materials, slides, and practice exams.",
+      "The study guide I used to pass the ISTQB CTFL 4.0 certification (Nov 2026): annotated syllabus, flashcards, study materials, slides, and practice exams.",
     stack: ["ISTQB CTFL", "Software Testing", "Markdown"],
     link: "https://arthurm51.github.io/CTFL/",
   },
   {
-    status: "pending",
-    name: "[Second project]",
+    status: "running",
+    name: "CTAL-TAE Test Automation Engineering Study Notes",
     description:
-      "[E.g.: personal automation suite, test framework, QA script, etc.]",
-    stack: ["[stack]"],
-    link: "",
-  },
-  {
-    status: "pending",
-    name: "[Third project]",
-    description: "[Reserved space — add when ready.]",
-    stack: ["[stack]"],
+      "In progress: preparing for the ISTQB CTAL-TAE 2.0 certification (advanced level in test automation engineering), with annotated material for all 8 syllabus chapters and flashcards.",
+    stack: ["ISTQB CTAL-TAE", "Test Automation", "Automation Architecture"],
     link: "",
   },
 ];

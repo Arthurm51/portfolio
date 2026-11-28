@@ -37,8 +37,12 @@ function renderProjects() {
   if (!grid || typeof PROJECTS === "undefined") return;
 
   grid.innerHTML = PROJECTS.map((project) => {
-    const badgeClass = project.status === "pass" ? "badge--pass" : "badge--pending";
-    const badgeLabel = project.status === "pass" ? "PASS" : "PENDING";
+    const badges = {
+      pass: ["badge--pass", "PASS"],
+      running: ["badge--running", "RUNNING"],
+      pending: ["badge--pending", "PENDING"],
+    };
+    const [badgeClass, badgeLabel] = badges[project.status] || badges.pending;
 
     const tags = (project.stack || [])
       .map((item) => `<span class="tag">${item}</span>`)

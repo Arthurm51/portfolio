@@ -1,6 +1,6 @@
 // Dados dos projetos exibidos na seção "Projetos".
 // Edite este array para adicionar seus projetos pessoais/open source.
-// status: "pass" (projeto publicado) | "pending" (placeholder, ainda não preenchido)
+// status: "pass" (projeto publicado) | "running" (em andamento, sem link) | "pending" (placeholder, ainda não preenchido)
 // link: se definido, o card inteiro vira um link único para essa URL.
 
 const PROJECTS = [
@@ -8,23 +8,16 @@ const PROJECTS = [
     status: "pass",
     name: "Estudos CTFL - Foundation Level",
     description:
-      "Guia de estudo para a certificação ISTQB CTFL 4.0: syllabus comentado, flashcards, materiais de estudo, slides e simulados de prova.",
+      "Guia de estudo que usei para ser aprovado na certificação ISTQB CTFL 4.0 (nov/2026): syllabus comentado, flashcards, materiais de estudo, slides e simulados de prova.",
     stack: ["ISTQB CTFL", "Testes de Software", "Markdown"],
     link: "https://arthurm51.github.io/CTFL/",
   },
   {
-    status: "pending",
-    name: "[Segundo projeto]",
+    status: "running",
+    name: "Estudos CTAL-TAE - Test Automation Engineering",
     description:
-      "[Ex: suíte de automação pessoal, framework de testes, script de QA, etc.]",
-    stack: ["[stack]"],
-    link: "",
-  },
-  {
-    status: "pending",
-    name: "[Terceiro projeto]",
-    description: "[Espaço reservado — adicione quando tiver pronto.]",
-    stack: ["[stack]"],
+      "Em andamento: preparação para a certificação ISTQB CTAL-TAE 2.0 (nível avançado em engenharia de automação de testes), com material comentado dos 8 capítulos do syllabus e flashcards.",
+    stack: ["ISTQB CTAL-TAE", "Automação de Testes", "Arquitetura de Automação"],
     link: "",
   },
 ];
